@@ -1,0 +1,46 @@
+PC-2442 | Python 3.12.13 | SymPy 1.14.0 | NumPy 2.5.5 | SciPy 1.18.1
+PASS  Exact energy–Casimir (6) modulo the endpoint derivative
+PASS  Cartesian and radial Liouville divergence, energy and current moments, mass flux, Green curl
+PASS  Signed Green integral on a graph with three turns
+PASS  Both boost derivatives, virial derivative and rational bounds
+PASS  Lane–Emden comparison equation and Sturm–Liouville square with boundary flux
+Numerical excursion constants, progress >= 0.36999992 P, exit <= 1.05085822 P
+Nonstatic M, Casimir, energy-Casimir, cubic and angular relative rates 2.5e-17 5.9e-18 1.6e-17 1.4e-17 3.7e-17
+Beta/cutoff, 9 powers, max scaled error at y=1e-9 3.5e-09
+Oscillating cutoff error envelopes passed
+Dual inequality and J derivatives across vacuum passed
+   k   kappa         X    Xkappa    Vkappa env/kap     rel Y    gap N   Ritz N   Ritz R   transfer
+0.25   1e-02  3.974388  3.923197  2.464008  0.78955    0.0089  1.23810  1.43399  1.41049  1.17784
+0.25   1e-03  3.974388  3.969204  2.541675  0.80158   0.00088  1.23810  1.43399  1.43162  1.23191
+0.25   1e-04  3.974388  3.973869  2.549624  0.80280   8.8e-05  1.23810  1.43399  1.43376  1.23748
+0.25   1e-05  3.974388  3.974336  2.550420  0.80292   8.8e-06  1.23810  1.43399  1.43397  1.23803
+ 0.5   1e-02  4.352875  4.304206  2.336348  0.76146    0.0093  1.16667  1.31656  1.29732  1.11502
+ 0.5   1e-03  4.352875  4.347948  2.403432  0.77218   0.00092  1.16667  1.31656  1.31462  1.16138
+ 0.5   1e-04  4.352875  4.352381  2.410283  0.77327   9.2e-05  1.16667  1.31656  1.31636  1.16614
+ 0.5   1e-05  4.352875  4.352825  2.410970  0.77338   9.2e-06  1.16667  1.31656  1.31654  1.16661
+   1   1e-02  5.355275  5.313056  2.130385  0.71505      0.01  1.06667  1.13661  1.12272  1.02565
+   1   1e-03  5.355275  5.350999  2.181426  0.72377     0.001  1.06667  1.13661  1.13521  1.06249
+   1   1e-04  5.355275  5.354847  2.186621  0.72465    0.0001  1.06667  1.13661  1.13647  1.06625
+   1   1e-05  5.355275  5.355233  2.187142  0.72474     1e-05  1.06667  1.13661  1.13659  1.06662
+1.25   1e-02  6.035570  5.998143  2.046995  0.69582     0.011  1.03030  1.06438  1.05224  0.99249
+1.25   1e-03  6.035570  6.031772  2.091827  0.70377    0.0011  1.03030  1.06438  1.06316  1.02646
+1.25   1e-04  6.035570  6.035190  2.096384  0.70457   0.00011  1.03030  1.06438  1.06426  1.02992
+1.25   1e-05  6.035570  6.035532  2.096840  0.70465   1.1e-05  1.03030  1.06438  1.06437  1.03026
+Integrated energy identity on 16 states, max |ΔH-B+G|/(B+G) 7.42e-11
+PASS  Numerical diagnostics on the indicated samples
+Lean 4.35.0 with -DwarningAsError=true
+PC2442.lean SHA-256 f7815b46583acaf63007ac59cd6073d9e9fba158cf29a89d0415eb6c00211d14
+'PC2442.field_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2442.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2442.simultaneous_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2442.boost_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2442.increase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2442.exterior_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2442.boost_derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2442.boost_progress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2442.weighted_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2442.excursion' depends on axioms: [propext, Classical.choice, Quot.sound]
+RadialGap.lean SHA-256 989ad7219350b7c89420d6372fee6c3202e0f0404b4c7330a85ebcca31362dd3
+'RadialGap.integrated_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS  11 auxiliary Lean declarations with the expected axiom lists
+PASS  All auxiliary checks completed. The full stability proof is analytic.

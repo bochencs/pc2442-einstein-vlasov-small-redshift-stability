@@ -1,0 +1,14 @@
+name = "PC2442"
+version = "0.1.0"
+defaultTargets = ["PC2442", "RadialGap"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "PC2442"
+
+[[lean_lib]]
+name = "RadialGap"
